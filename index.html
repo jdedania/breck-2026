@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Breck Trip">
+<meta name="theme-color" content="#1f3a5f">
+<title>Breck Trip · Dec 9–13, 2026</title>
+<style>
+  :root{
+    --navy:#1f3a5f; --ice:#eef4fa; --line:#dde5ee; --text:#1c2733;
+    --muted:#66758a; --accent:#2f7dd1; --gold:#c8902e; --card:#fff;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+       background:var(--ice);color:var(--text);line-height:1.45;
+       padding-bottom:calc(76px + env(safe-area-inset-bottom))}
+  header{background:var(--navy);color:#fff;padding:calc(18px + env(safe-area-inset-top)) 18px 18px}
+  header h1{margin:0;font-size:22px;letter-spacing:.2px}
+  header p{margin:4px 0 0;opacity:.85;font-size:14px}
+  main{max-width:680px;margin:0 auto;padding:14px}
+  section{display:none} section.active{display:block}
+  h2{font-size:15px;text-transform:uppercase;letter-spacing:.8px;color:var(--muted);margin:22px 4px 8px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin-bottom:12px}
+  .day-title{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:6px}
+  .day-title b{font-size:17px}
+  .day-title span{font-size:13px;color:var(--muted)}
+  .item{display:flex;gap:12px;padding:8px 0;border-top:1px solid var(--line)}
+  .item:first-of-type{border-top:none}
+  .time{min-width:70px;font-size:13px;font-weight:600;color:var(--navy)}
+  .what{flex:1;font-size:15px}
+  .what small{display:block;color:var(--muted);font-size:13px}
+  a{color:var(--accent);text-decoration:none;font-weight:500}
+  .btn{display:inline-block;margin:6px 6px 0 0;padding:7px 12px;border-radius:999px;
+       background:var(--ice);border:1px solid var(--line);font-size:13px}
+  .btn.primary{background:var(--accent);color:#fff;border-color:var(--accent)}
+  .tag{display:inline-block;font-size:11px;font-weight:700;padding:2px 8px;border-radius:999px;
+       background:#fff4e0;color:var(--gold);margin-left:6px;vertical-align:middle}
+  .place{padding:10px 0;border-top:1px solid var(--line)}
+  .place:first-child{border-top:none}
+  .place .name{font-size:16px;font-weight:600}
+  .place .meta{font-size:13px;color:var(--muted)}
+  .kv{display:grid;grid-template-columns:110px 1fr;gap:4px 10px;font-size:15px}
+  .kv div:nth-child(odd){color:var(--muted);font-size:13px;padding-top:2px}
+  .note{font-size:13px;color:var(--muted);margin-top:8px}
+  nav{position:fixed;bottom:0;left:0;right:0;background:#fff;border-top:1px solid var(--line);
+      display:flex;padding-bottom:env(safe-area-inset-bottom)}
+  nav button{flex:1;border:none;background:none;padding:10px 0 12px;font-size:12px;color:var(--muted);font-family:inherit}
+  nav button .ic{display:block;font-size:20px;margin-bottom:2px}
+  nav button.active{color:var(--navy);font-weight:700}
+  .home{display:flex;align-items:center;gap:8px;background:#fff;border:1px solid var(--line);border-radius:12px;padding:10px 14px;margin-bottom:12px;font-size:14px}
+  .walk{display:inline-block;font-size:12px;font-weight:700;color:#2e7d4f;background:#e8f5ee;border-radius:999px;padding:2px 8px;margin-left:6px}
+  header a{color:#fff;text-decoration:underline}
+  .today{outline:2px solid var(--accent)}
+</style>
+</head>
+<body>
+
+<header>
+  <h1>🏔️ Breckenridge Trip</h1>
+  <p>Wed Dec 9 – Sun Dec 13, 2026</p><p>🏠 <a href="https://www.google.com/maps/search/?api=1&query=610+Columbine+Rd,+Breckenridge,+CO+80424" target="_blank">610 Columbine Rd #6111, Breckenridge, CO 80424</a></p>
+</header>
+
+<main>
+
+<!-- ================= SCHEDULE ================= -->
+<section id="schedule" class="active">
+<div class="home">🏠 <span>Home: <a href="https://www.google.com/maps/search/?api=1&query=610+Columbine+Rd,+Breckenridge,+CO+80424" target="_blank">610 Columbine Rd #6111, Breckenridge, CO 80424</a></span></div>
+
+  <div class="card" data-date="2026-12-09">
+    <div class="day-title"><b>Wed, Dec 9</b><span>Travel day</span></div>
+    <div class="item"><div class="time">12:35 PM ET</div><div class="what">✈️ Depart IAD → DEN (nonstop, 4h 9m)</div></div>
+    <div class="item"><div class="time">2:44 PM MT</div><div class="what">Arrive Denver (DEN)</div></div>
+    <div class="item"><div class="time">3:00 PM</div><div class="what">🚗 Pick up Avis rental at DEN<small>Reservation under Ravi D</small></div></div>
+    <div class="item"><div class="time">Evening</div><div class="what">Drive to Breck, check in to Airbnb
+      <br><a class="btn" href="https://www.google.com/maps/dir/?api=1&origin=Denver+International+Airport&destination=610+Columbine+Rd,+Breckenridge,+CO+80424&travelmode=driving" target="_blank">Directions DEN → Airbnb</a></div></div>
+    <div class="item"><div class="time">Dinner</div><div class="what">🍜 Thai / Pan-Asian night
+      <small>Bangkok Happy Bowl, Thai Chili 89, or Peak of Asia. See Food tab for walk times.</small></div></div>
+  </div>
+
+  <div class="card" data-date="2026-12-10">
+    <div class="day-title"><b>Thu, Dec 10</b><span>Ski day 1</span></div>
+    <div class="item"><div class="time">Morning</div><div class="what">❄️ Check conditions
+      <br><a class="btn primary" href="https://www.breckenridge.com/the-mountain/mountain-conditions/snow-and-weather-report.aspx" target="_blank">Snow Report</a><a class="btn" href="https://www.breckenridge.com/the-mountain/mountain-conditions/terrain-and-lift-status.aspx" target="_blank">Lifts & Trails</a></div></div>
+    <div class="item"><div class="time">Breakfast</div><div class="what">🥞 Pick one (top pick first):<br><a href="https://www.bluemooseatbreck.com/" target="_blank">Blue Moose</a><span class="walk">🚶 ~0.5 mi · 10 min</span> <small>opens 7am, closest · <a href="https://www.google.com/maps/dir/?api=1&origin=610+Columbine+Rd,+Breckenridge,+CO+80424&destination=540+S+Main+St,+Breckenridge,+CO&travelmode=walking" target="_blank">walk route</a></small><br><a href="https://coolrivercoffeehouse.com/" target="_blank">Cool River Coffee House</a><span class="walk">🚶 ~0.7 mi · 14 min</span> <small>opens 7am, quick counter service · <a href="https://www.google.com/maps/dir/?api=1&origin=610+Columbine+Rd,+Breckenridge,+CO+80424&destination=325+S+Main+St,+Breckenridge,+CO&travelmode=walking" target="_blank">walk route</a></small><br><a href="https://www.columbinecafebreck.com/" target="_blank">Columbine Café</a><span class="walk">🚶 ~0.9 mi · 18 min</span> <small>opens 7:30am, expect a wait · <a href="https://www.google.com/maps/dir/?api=1&origin=610+Columbine+Rd,+Breckenridge,+CO+80424&destination=109+S+Main+St,+Breckenridge,+CO&travelmode=walking" target="_blank">walk route</a></small></div></div>
+    <div class="item"><div class="time">All day</div><div class="what">⛷️ Ski Breck</div></div>
+    <div class="item"><div class="time">6:15 PM MT</div><div class="what">🏈 Thursday Night Football <span class="tag">Prime Video</span>
+      <small>Vikings @ Patriots. Watch at a bar with good food: Blue Stag, Downstairs at Eric's, or Napper Tandy's</small></div></div>
+  </div>
+
+  <div class="card" data-date="2026-12-11">
+    <div class="day-title"><b>Fri, Dec 11</b><span>Ski day 2</span></div>
+    <div class="item"><div class="time">Morning</div><div class="what">❄️ Check conditions
+      <br><a class="btn primary" href="https://www.breckenridge.com/the-mountain/mountain-conditions/snow-and-weather-report.aspx" target="_blank">Snow Report</a><a class="btn" href="https://www.breckenridge.com/the-mountain/mountain-conditions/terrain-and-lift-status.aspx" target="_blank">Lifts & Trails</a></div></div>
+    <div class="item"><div class="time">Breakfast</div><div class="what">🥞 Pick one (top pick first):<br><a href="https://www.columbinecafebreck.com/" target="_blank">Columbine Café</a><span class="walk">🚶 ~0.9 mi · 18 min</span> <small>opens 7:30am, expect a wait · <a href="https://www.google.com/maps/dir/?api=1&origin=610+Columbine+Rd,+Breckenridge,+CO+80424&destination=109+S+Main+St,+Breckenridge,+CO&travelmode=walking" target="_blank">walk route</a></small><br><a href="https://www.bluemooseatbreck.com/" target="_blank">Blue Moose</a><span class="walk">🚶 ~0.5 mi · 10 min</span> <small>opens 7am, closest · <a href="https://www.google.com/maps/dir/?api=1&origin=610+Columbine+Rd,+Breckenridge,+CO+80424&destination=540+S+Main+St,+Breckenridge,+CO&travelmode=walking" target="_blank">walk route</a></small><br><a href="https://coolrivercoffeehouse.com/" target="_blank">Cool River Coffee House</a><span class="walk">🚶 ~0.7 mi · 14 min</span> <small>opens 7am, quick counter service · <a href="https://www.google.com/maps/dir/?api=1&origin=610+Columbine+Rd,+Breckenridge,+CO+80424&destination=325+S+Main+St,+Breckenridge,+CO&travelmode=walking" target="_blank">walk route</a></small></div></div>
+    <div class="item"><div class="time">All day</div><div class="what">⛷️ Ski Breck</div></div>
+    <div class="item"><div class="time">7:15 PM</div><div class="what">🍣 Sushi dinner: <a href="https://www.mtflyingfish.com/" target="_blank">Mountain Flying Fish</a> <span class="tag">Booked</span><span class="walk">🚶 ~0.5 mi · 10 min</span>
+      <small>La Cima Mall, 500 S Main St #3H · (970) 453-1502</small></div></div>
+  </div>
+
+  <div class="card" data-date="2026-12-12">
+    <div class="day-title"><b>Sat, Dec 12</b><span>Ski day 3</span></div>
+    <div class="item"><div class="time">Morning</div><div class="what">❄️ Check conditions
+      <br><a class="btn primary" href="https://www.breckenridge.com/the-mountain/mountain-conditions/snow-and-weather-report.aspx" target="_blank">Snow Report</a><a class="btn" href="https://www.breckenridge.com/the-mountain/mountain-conditions/terrain-and-lift-status.aspx" target="_blank">Lifts & Trails</a></div></div>
+    <div class="item"><div class="time">Breakfast</div><div class="what">🥞 Pick one (top pick first):<br><a href="https://coolrivercoffeehouse.com/" target="_blank">Cool River Coffee House</a><span class="walk">🚶 ~0.7 mi · 14 min</span> <small>opens 7am, quick counter service · <a href="https://www.google.com/maps/dir/?api=1&origin=610+Columbine+Rd,+Breckenridge,+CO+80424&destination=325+S+Main+St,+Breckenridge,+CO&travelmode=walking" target="_blank">walk route</a></small><br><a href="https://www.bluemooseatbreck.com/" target="_blank">Blue Moose</a><span class="walk">🚶 ~0.5 mi · 10 min</span> <small>opens 7am, closest · <a href="https://www.google.com/maps/dir/?api=1&origin=610+Columbine+Rd,+Breckenridge,+CO+80424&destination=540+S+Main+St,+Breckenridge,+CO&travelmode=walking" target="_blank">walk route</a></small><br><a href="https://www.columbinecafebreck.com/" target="_blank">Columbine Café</a><span class="walk">🚶 ~0.9 mi · 18 min</span> <small>opens 7:30am, expect a wait · <a href="https://www.google.com/maps/dir/?api=1&origin=610+Columbine+Rd,+Breckenridge,+CO+80424&destination=109+S+Main+St,+Breckenridge,+CO&travelmode=walking" target="_blank">walk route</a></small></div></div>
+    <div class="item"><div class="time">All day</div><div class="what">⛷️ Ski Breck</div></div>
+    <div class="item"><div class="time">7:30 PM</div><div class="what">🥩 Steak dinner: <a href="https://www.briarrosechophouse.com/" target="_blank">Briar Rose Chophouse & Saloon</a> <span class="tag">Booked</span>
+      <span class="walk">🚶 ~0.9 mi · 18 min</span><small>109 Lincoln Ave · (970) 453-9948</small></div></div>
+  </div>
+
+  <div class="card" data-date="2026-12-13">
+    <div class="day-title"><b>Sun, Dec 13</b><span>Head home</span></div>
+    <div class="item"><div class="time">~7:00 AM</div><div class="what">Check out, drive to DEN (~2 hrs, more in snow)
+      <small>Allow extra time for I-70 and winter weather</small>
+      <br><a class="btn" href="https://www.google.com/maps/dir/?api=1&origin=610+Columbine+Rd,+Breckenridge,+CO+80424&destination=Denver+International+Airport&travelmode=driving" target="_blank">Directions Airbnb → DEN</a></div></div>
+    <div class="item"><div class="time">10:00 AM</div><div class="what">🚗 Return Avis rental at DEN</div></div>
+    <div class="item"><div class="time">12:00 PM MT</div><div class="what">✈️ Depart DEN → IAD (nonstop, 3h 19m)</div></div>
+    <div class="item"><div class="time">5:19 PM ET</div><div class="what">Arrive Washington Dulles (IAD) 🏠</div></div>
+  </div>
+
+</section>
+
+<!-- ================= FOOD ================= -->
+<section id="food">
+<div class="home">🏠 <span>Home: <a href="https://www.google.com/maps/search/?api=1&query=610+Columbine+Rd,+Breckenridge,+CO+80424" target="_blank">610 Columbine Rd #6111, Breckenridge, CO 80424</a></span></div>
+
+  <h2>Breakfast</h2>
+  <div class="card">
+    <div class="place"><div class="name"><a href="https://www.bluemooseatbreck.com/" target="_blank">Blue Moose</a></div>
+      <div class="meta"><span class="walk" style="margin-left:0">🚶 ~0.5 mi · 10 min</span> 540 S Main St · opens 7am · classic diner breakfast, closest pick</div>
+      <a class="btn" href="https://www.google.com/maps/dir/?api=1&origin=610+Columbine+Rd,+Breckenridge,+CO&destination=540+S+Main+St,+Breckenridge,+CO&travelmode=walking" target="_blank">Walk there</a></div>
+    <div class="place"><div class="name"><a href="https://www.columbinecafebreck.com/" target="_blank">Columbine Café</a></div>
+      <div class="meta"><span class="walk" style="margin-left:0">🚶 ~0.9 mi · 18 min</span> 109 S Main St · 7:30am–1:30pm · local favorite, expect a wait</div>
+      <a class="btn" href="https://www.google.com/maps/dir/?api=1&origin=610+Columbine+Rd,+Breckenridge,+CO&destination=109+S+Main+St,+Breckenridge,+CO&travelmode=walking" target="_blank">Walk there</a></div>
+    <div class="place"><div class="name"><a href="https://coolrivercoffeehouse.com/" target="_blank">Cool River Coffee House</a></div>
+      <div class="meta"><span class="walk" style="margin-left:0">🚶 ~0.7 mi · 14 min</span> 325 S Main St · 7am–3pm · counter service, quick</div>
+      <a class="btn" href="https://www.google.com/maps/dir/?api=1&origin=610+Columbine+Rd,+Breckenridge,+CO&destination=325+S+Main+St,+Breckenridge,+CO&travelmode=walking" target="_blank">Walk there</a></div>
+    <div class="place"><div class="name"><a href="http://www.thecrownbreckenridge.com/" target="_blank">The Crown</a></div>
+      <div class="meta"><span class="walk" style="margin-left:0">🚶 ~0.8 mi · 16 min</span> 215 S Main St · opens 8am · coffee, burritos, grab-and-go</div>
+      <a class="btn" href="https://www.google.com/maps/dir/?api=1&origin=610+Columbine+Rd,+Breckenridge,+CO&destination=215+S+Main+St,+Breckenridge,+CO&travelmode=walking" target="_blank">Walk there</a></div>
+  </div>
+
+  <h2>Wed Dinner · Thai / Pan-Asian</h2>
+  <div class="card">
+    <div class="place"><div class="name"><a href="https://www.bangkokhappybowl.com/breckenridge-co" target="_blank">Bangkok Happy Bowl</a></div>
+      <div class="meta"><span class="walk" style="margin-left:0">🚶 ~1.1 mi · 22 min</span> 103.5 N Main St · Thai + sushi · open until 9:30pm</div></div>
+    <div class="place"><div class="name"><a href="https://www.thaichilibreckenridge.com/" target="_blank">Thai Chili 89 Street Food</a></div>
+      <div class="meta"><span class="walk" style="margin-left:0">🚶 ~1.1 mi · 22 min</span> 100 N Main St #204 · casual Thai street food</div>
+      <a class="btn" href="https://www.google.com/maps/dir/?api=1&origin=610+Columbine+Rd,+Breckenridge,+CO+80424&destination=100+N+Main+St+%23204,+Breckenridge,+CO&travelmode=walking" target="_blank">Walk there</a></div>
+    <div class="place"><div class="name"><a href="https://peakofasia.com/" target="_blank">Peak of Asia</a></div>
+      <div class="meta"><span class="walk" style="margin-left:0">🚶 ~0.5 mi · 10 min</span> 500 S Main St · Vietnamese, pho · full bar · until 9pm (closed Tue)</div>
+      <a class="btn" href="https://www.google.com/maps/dir/?api=1&origin=610+Columbine+Rd,+Breckenridge,+CO+80424&destination=500+S+Main+St,+Breckenridge,+CO&travelmode=walking" target="_blank">Walk there</a></div>
+  </div>
+
+  <h2>Thu · Game Night Bar Food</h2>
+  <div class="card">
+    <div class="place"><div class="name"><a href="https://bluestagsaloon.com/" target="_blank">The Blue Stag Saloon</a></div>
+      <div class="meta"><span class="walk" style="margin-left:0">🚶 ~0.7 mi · 14 min</span> 323 S Main St · burgers, wings, bison chili, wood-fired pizza, bourbon</div>
+      <a class="btn" href="https://www.google.com/maps/dir/?api=1&origin=610+Columbine+Rd,+Breckenridge,+CO+80424&destination=323+S+Main+St,+Breckenridge,+CO&travelmode=walking" target="_blank">Walk there</a></div>
+    <div class="place"><div class="name"><a href="http://www.downstairsaterics.com/new/" target="_blank">Downstairs at Eric's</a></div>
+      <div class="meta"><span class="walk" style="margin-left:0">🚶 ~0.9 mi · 18 min</span> 111 S Main St · sports bar with 25 TVs · pizza, wings · no reservations</div>
+      <a class="btn" href="https://www.google.com/maps/dir/?api=1&origin=610+Columbine+Rd,+Breckenridge,+CO+80424&destination=111+S+Main+St,+Breckenridge,+CO&travelmode=walking" target="_blank">Walk there</a></div>
+    <div class="place"><div class="name"><a href="https://nappertandysbreck.com/" target="_blank">Napper Tandy's Irish Pub</a></div>
+      <div class="meta"><span class="walk" style="margin-left:0">🚶 ~0.9 mi · 18 min</span> 110 Lincoln Ave · lots of TVs · Irish pub fare</div>
+      <a class="btn" href="https://www.google.com/maps/dir/?api=1&origin=610+Columbine+Rd,+Breckenridge,+CO+80424&destination=110+Lincoln+Ave,+Breckenridge,+CO&travelmode=walking" target="_blank">Walk there</a></div>
+    <div class="place"><div class="name"><a href="https://thegoldpansaloon.com/" target="_blank">The Gold Pan Saloon</a></div>
+      <div class="meta"><span class="walk" style="margin-left:0">🚶 ~1.1 mi · 22 min</span> 103 N Main St · historic saloon since 1879 · burgers, green chili</div>
+      <a class="btn" href="https://www.google.com/maps/dir/?api=1&origin=610+Columbine+Rd,+Breckenridge,+CO+80424&destination=103+N+Main+St,+Breckenridge,+CO&travelmode=walking" target="_blank">Walk there</a></div>
+  </div>
+
+  <h2>Booked Dinners</h2>
+  <div class="card">
+    <div class="place"><div class="name"><a href="https://www.mtflyingfish.com/" target="_blank">Mountain Flying Fish</a> <span class="tag">Fri 7:15 PM</span></div>
+      <div class="meta"><span class="walk" style="margin-left:0">🚶 ~0.5 mi · 10 min</span> 500 S Main St #3H (La Cima Mall) · (970) 453-1502</div>
+      <a class="btn" href="https://www.google.com/maps/dir/?api=1&origin=610+Columbine+Rd,+Breckenridge,+CO+80424&destination=500+S+Main+St+%233H+(La+Cima+Mall),+Breckenridge,+CO&travelmode=walking" target="_blank">Walk there</a></div>
+    <div class="place"><div class="name"><a href="https://www.briarrosechophouse.com/" target="_blank">Briar Rose Chophouse</a> <span class="tag">Sat 7:30 PM</span></div>
+      <div class="meta"><span class="walk" style="margin-left:0">🚶 ~0.9 mi · 18 min</span> 109 Lincoln Ave · (970) 453-9948</div>
+      <a class="btn" href="https://www.google.com/maps/dir/?api=1&origin=610+Columbine+Rd,+Breckenridge,+CO+80424&destination=109+Lincoln+Ave,+Breckenridge,+CO&travelmode=walking" target="_blank">Walk there</a></div>
+  </div>
+</section>
+
+<!-- ================= BARS ================= -->
+<section id="bars">
+<div class="home">🏠 <span>Home: <a href="https://www.google.com/maps/search/?api=1&query=610+Columbine+Rd,+Breckenridge,+CO+80424" target="_blank">610 Columbine Rd #6111, Breckenridge, CO 80424</a></span></div>
+  <h2>Bars & Cocktails</h2>
+  <div class="card">
+    <div class="place"><div class="name"><a href="https://rmumtnculture.com/pages/rmu-breckenridge" target="_blank">RMU Breckenridge</a></div>
+      <div class="meta"><span class="walk" style="margin-left:0">🚶 ~0.9 mi · 18 min</span> 114 S Main St · après bar + ski shop · 12pm–12am</div>
+      <a class="btn" href="https://www.google.com/maps/dir/?api=1&origin=610+Columbine+Rd,+Breckenridge,+CO+80424&destination=114+S+Main+St,+Breckenridge,+CO&travelmode=walking" target="_blank">Walk there</a></div>
+    <div class="place"><div class="name"><a href="https://chaletbreckenridge.com/" target="_blank">The Chalet</a></div>
+      <div class="meta"><span class="walk" style="margin-left:0">🚶 ~0.9 mi · 18 min</span> Main St · speakeasy cocktails, DJs · Wed–Sat 4pm–1am · HH 4–6pm</div></div>
+    <div class="place"><div class="name"><a href="https://bluestagsaloon.com/" target="_blank">The Blue Stag Saloon</a></div>
+      <div class="meta"><span class="walk" style="margin-left:0">🚶 ~0.7 mi · 14 min</span> 323 S Main St · bourbon, craft beer, fire pit · 11am–11pm</div>
+      <a class="btn" href="https://www.google.com/maps/dir/?api=1&origin=610+Columbine+Rd,+Breckenridge,+CO+80424&destination=323+S+Main+St,+Breckenridge,+CO&travelmode=walking" target="_blank">Walk there</a></div>
+    <div class="place"><div class="name"><a href="https://thegoldpansaloon.com/" target="_blank">The Gold Pan Saloon</a></div>
+      <div class="meta"><span class="walk" style="margin-left:0">🚶 ~1.1 mi · 22 min</span> 103 N Main St · historic saloon · late Fri–Sat</div>
+      <a class="btn" href="https://www.google.com/maps/dir/?api=1&origin=610+Columbine+Rd,+Breckenridge,+CO+80424&destination=103+N+Main+St,+Breckenridge,+CO&travelmode=walking" target="_blank">Walk there</a></div>
+    <div class="place"><div class="name"><a href="https://nappertandysbreck.com/" target="_blank">Napper Tandy's</a></div>
+      <div class="meta"><span class="walk" style="margin-left:0">🚶 ~0.9 mi · 18 min</span> 110 Lincoln Ave · Irish pub, live music, dance floor</div>
+      <a class="btn" href="https://www.google.com/maps/dir/?api=1&origin=610+Columbine+Rd,+Breckenridge,+CO+80424&destination=110+Lincoln+Ave,+Breckenridge,+CO&travelmode=walking" target="_blank">Walk there</a></div>
+    <div class="place"><div class="name"><a href="http://www.downstairsaterics.com/new/" target="_blank">Downstairs at Eric's</a></div>
+      <div class="meta"><span class="walk" style="margin-left:0">🚶 ~0.9 mi · 18 min</span> 111 S Main St · sports bar & arcade · bar until midnight</div>
+      <a class="btn" href="https://www.google.com/maps/dir/?api=1&origin=610+Columbine+Rd,+Breckenridge,+CO+80424&destination=111+S+Main+St,+Breckenridge,+CO&travelmode=walking" target="_blank">Walk there</a></div>
+    <div class="place"><div class="name"><a href="https://breckenridgedistillery.com/" target="_blank">Breckenridge Distillery Tasting Room</a></div>
+      <div class="meta"><span class="walk" style="margin-left:0">🚶 ~0.9 mi · 17 min</span> 137 S Main St · local whiskey & spirits</div>
+      <a class="btn" href="https://www.google.com/maps/dir/?api=1&origin=610+Columbine+Rd,+Breckenridge,+CO+80424&destination=137+S+Main+St,+Breckenridge,+CO&travelmode=walking" target="_blank">Walk there</a></div>
+    <div class="place"><div class="name"><a href="https://brokencompassbrewing.com/" target="_blank">Broken Compass Brewing</a></div>
+      <div class="meta"><span class="walk" style="margin-left:0">🚶 ~0.5 mi · 10 min</span> 520 S Main St · local brewery taproom</div>
+      <a class="btn" href="https://www.google.com/maps/dir/?api=1&origin=610+Columbine+Rd,+Breckenridge,+CO+80424&destination=520+S+Main+St,+Breckenridge,+CO&travelmode=walking" target="_blank">Walk there</a></div>
+    <div class="place"><div class="name"><a href="https://micasabreck.com/" target="_blank">Mi Casa Cantina</a></div>
+      <div class="meta"><span class="walk" style="margin-left:0">🚶 ~0.4 mi · 8 min</span> 600 S Park Ave · margaritas, après · closes 9pm</div>
+      <a class="btn" href="https://www.google.com/maps/dir/?api=1&origin=610+Columbine+Rd,+Breckenridge,+CO+80424&destination=600+S+Park+Ave,+Breckenridge,+CO&travelmode=walking" target="_blank">Walk there</a></div>
+  </div>
+</section>
+
+<!-- ================= INFO ================= -->
+<section id="info">
+<div class="home">🏠 <span>Home: <a href="https://www.google.com/maps/search/?api=1&query=610+Columbine+Rd,+Breckenridge,+CO+80424" target="_blank">610 Columbine Rd #6111, Breckenridge, CO 80424</a></span></div>
+  <h2>Flights</h2>
+  <div class="card">
+    <div class="kv">
+      <div>Date</div><div>Wed, Dec 9, 2026</div>
+      <div>Route</div><div>IAD Washington → DEN Denver</div>
+      <div>Times</div><div>12:35 PM ET → 2:44 PM MT</div>
+      <div>Duration</div><div>4h 9m · Nonstop</div>
+    </div>
+  </div>
+  <div class="card">
+    <div class="kv">
+      <div>Date</div><div>Sun, Dec 13, 2026</div>
+      <div>Route</div><div>DEN Denver → IAD Washington</div>
+      <div>Times</div><div>12:00 PM MT → 5:19 PM ET</div>
+      <div>Duration</div><div>3h 19m · Nonstop</div>
+    </div>
+  </div>
+
+  <h2>Rental Car</h2>
+  <div class="card">
+    <div class="kv">
+      <div>Company</div><div>Avis · Denver Airport (DEN)</div>
+      <div>Name</div><div>Ravi D</div>
+      <div>Pick up</div><div>Wed Dec 9 · 3:00 PM</div>
+      <div>Return</div><div>Sun Dec 13 · 10:00 AM</div>
+    </div>
+  </div>
+
+  <h2>Airbnb</h2>
+  <div class="card">
+    <div class="kv">
+      <div>Address</div><div><a href="https://www.google.com/maps/search/?api=1&query=610+Columbine+Rd,+Breckenridge,+CO+80424" target="_blank">610 Columbine Rd #6111<br>Breckenridge, CO 80424</a></div>
+    </div>
+    <a class="btn primary" href="https://www.google.com/maps/search/?api=1&query=610+Columbine+Rd,+Breckenridge,+CO+80424" target="_blank">Open in Maps</a>
+  </div>
+
+  <h2>Mountain</h2>
+  <div class="card">
+    <a class="btn primary" href="https://www.breckenridge.com/the-mountain/mountain-conditions/snow-and-weather-report.aspx" target="_blank">Snow & Weather</a>
+    <a class="btn" href="https://www.breckenridge.com/the-mountain/mountain-conditions/terrain-and-lift-status.aspx" target="_blank">Lifts & Trails</a>
+  </div>
+</section>
+
+<p class="note" style="text-align:center">🚶 Walk times are approximate. Tap "Walk there" for the exact route.</p>
+</main>
+
+<nav>
+  <button class="active" data-tab="schedule"><span class="ic">📅</span>Schedule</button>
+  <button data-tab="food"><span class="ic">🍽️</span>Food</button>
+  <button data-tab="bars"><span class="ic">🍸</span>Bars</button>
+  <button data-tab="info"><span class="ic">✈️</span>Info</button>
+</nav>
+
+<script>
+  // Tab switching
+  document.querySelectorAll('nav button').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      document.querySelectorAll('nav button').forEach(function(b){ b.classList.remove('active'); });
+      document.querySelectorAll('section').forEach(function(s){ s.classList.remove('active'); });
+      btn.classList.add('active');
+      document.getElementById(btn.dataset.tab).classList.add('active');
+      window.scrollTo(0,0);
+    });
+  });
+  // Highlight today's card during the trip
+  var d = new Date();
+  var today = d.getFullYear() + '-' + String(d.getMonth()+1).padStart(2,'0') + '-' + String(d.getDate()).padStart(2,'0');
+  var card = document.querySelector('[data-date="' + today + '"]');
+  if (card) { card.classList.add('today'); card.scrollIntoView({behavior:'smooth', block:'start'}); }
+</script>
+</body>
+</html>
